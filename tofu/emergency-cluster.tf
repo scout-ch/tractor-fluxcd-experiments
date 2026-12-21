@@ -8,7 +8,7 @@ module "kaas_emergency" {
 
   cluster = {
     name      = "tractor-k8s-emergency"
-    version   = "1.35"
+    version   = "1.37"
     pack_name = "dedicated_4"
     region    = "dc3-a"
   }

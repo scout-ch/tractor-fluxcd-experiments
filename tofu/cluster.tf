@@ -8,7 +8,7 @@ module "kaas" {
 
   cluster = {
     name    = local.cluster_name
-    version = "1.35"
+    version = "1.37"
   }
 
   cluster_instance_pools = {
